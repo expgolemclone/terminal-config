@@ -13,8 +13,9 @@ if ($profiles.Count -ne 1 -or $profiles[0].ContainsKey('source') -or
     $profiles[0].hidden -ne $false -or $profiles[0]['elevate'] -eq $true -or
     $settings.profiles.defaults['elevate'] -eq $true -or
     $profiles[0]['commandline'] -cne 'mise.exe exec -- pwsh' -or
+    $profiles[0]['startingDirectory'] -cne '%USERPROFILE%' -or
     $settings.profiles.defaults.ContainsKey('commandline')) {
-    throw 'The default profile must be visible, non-elevated PowerShell selected by mise.exe exec -- pwsh, without a dynamic source or default commandline.'
+    throw 'The default profile must be visible, non-elevated PowerShell selected by mise.exe exec -- pwsh with startingDirectory %USERPROFILE%, without a dynamic source or default commandline.'
 }
 foreach ($profile in $settings.profiles.list) {
     if ($profile.guid -eq '{61c54bbd-c2c6-5271-96e7-009a87ff44bf}' -and
