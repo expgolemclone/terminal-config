@@ -41,7 +41,8 @@
         "defaults": 
         {
             "colorScheme": "Soft Night",
-            "useAcrylic": false
+            "opacity": 82,
+            "useAcrylic": true
         },
         "list": 
         [
@@ -105,7 +106,7 @@
     "schemes": 
     [
         {
-            "background": "#000000",
+            "background": "#080919",
             "black": "#000000",
             "blue": "#82AAFF",
             "brightBlack": "#FFFFFF",
