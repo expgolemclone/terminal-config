@@ -41,6 +41,12 @@
         "defaults": 
         {
             "colorScheme": "Soft Night",
+            "font":
+            {
+                "cellHeight": "1.4256",
+                "face": "JetBrains Mono, Noto Sans Mono CJK JP",
+                "size": 12
+            },
             "opacity": 82,
             "useAcrylic": true
         },

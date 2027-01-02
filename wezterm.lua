@@ -6,7 +6,13 @@ config.use_ime = true
 config.enable_tab_bar = false
 config.window_decorations = 'RESIZE'
 config.window_close_confirmation = 'NeverPrompt'
-config.window_background_opacity = 0.82
+local nixos = wezterm.target_triple:match('linux') and #wezterm.glob('/etc/NIXOS') > 0
+if nixos or wezterm.target_triple:match('windows') then
+  config.font = wezterm.font_with_fallback { 'JetBrains Mono', 'Noto Sans Mono CJK JP' }
+  config.font_size = 12
+  config.line_height = 1.08
+end
+config.window_background_opacity = nixos and 0.90 or 0.82
 config.audible_bell = 'Disabled'
 config.check_for_updates = false
 config.colors = {
