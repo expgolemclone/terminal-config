@@ -69,7 +69,8 @@
                 "guid": "{0abf2573-957b-47aa-a446-1520de09332c}",
                 "hidden": false,
                 "name": "PowerShell",
-                "startingDirectory": "%USERPROFILE%"
+                "startingDirectory": "%USERPROFILE%",
+                "useAcrylic": false
             },
             {
                 "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
