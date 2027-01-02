@@ -12,7 +12,7 @@ if nixos or wezterm.target_triple:match('windows') then
   config.font_size = 12
   config.line_height = 1.08
 end
-config.window_background_opacity = nixos and 0.90 or 0.82
+config.window_background_opacity = 0.82
 config.audible_bell = 'Disabled'
 config.check_for_updates = false
 config.colors = {
