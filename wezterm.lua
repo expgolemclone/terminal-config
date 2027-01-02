@@ -5,6 +5,7 @@ config.default_prog = { 'mise', 'exec', '--', 'pwsh', '-NoLogo' }
 config.use_ime = true
 config.enable_tab_bar = false
 config.window_decorations = 'RESIZE'
+config.window_close_confirmation = 'NeverPrompt'
 config.window_background_opacity = 0.82
 config.audible_bell = 'Disabled'
 config.check_for_updates = false
